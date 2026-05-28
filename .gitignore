@@ -1,0 +1,6 @@
+**/node_modules/
+**/local-start.sh
+**/local-start.cmd
+**/.env
+gai2019q@remote.students.cs.ubc.ca
+**/.idea/

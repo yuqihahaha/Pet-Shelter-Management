@@ -1,0 +1,50 @@
+.viewing {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 80px 170px;
+    gap: 80px;
+}
+
+.medical-records-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 16px;
+    text-align: left;
+}
+  
+.medical-records-table td {
+    text-align: center;
+}
+
+.join {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.select {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.select-condition {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+.select-button-container {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+.join-inputs {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.viewing form {
+    gap: 30px;
+}

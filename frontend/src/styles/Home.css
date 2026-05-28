@@ -1,0 +1,22 @@
+.home {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+    align-items: center;
+    margin: 80px 170px;
+}
+
+.pet-shelters {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+
+.pet-shelters img {
+    height: 150px;
+    width: auto;
+}
+
+.home h1 {
+    font-size: 60px;
+}

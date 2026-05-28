@@ -1,0 +1,183 @@
+.advanced {
+    display: flex;
+    flex-direction: column;
+    margin: 80px 160px;
+    align-items: center;
+}
+
+.no-border {
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.no-border th, .no-border td {
+  padding: 8px 16px;
+  text-align: left;
+  border: none;
+}
+
+.donor-title-box {
+  background-color: #ffedd5;
+  padding: 25px 40px;
+  margin: 60px auto 30px auto;
+  border-radius: 16px;
+  max-width: 600px;
+  text-align: center;
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out;
+}
+
+.donor-title-text {
+  font-size: 32px;
+  font-weight: 800;
+  color: #9a3412;
+  margin: 0;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.donation-section {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.donation-section h3 {
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+}
+
+.fetch-button {
+  background-color: #fbd1b7;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+}
+
+.fetch-button:hover {
+  background-color: #fcb78e;
+}
+
+.donation-amount {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 10px 0;
+  color: #4B2E2E;
+}
+
+.sub-section-header {
+  font-size: 22px;
+  margin-top: 40px;
+  margin-bottom: 12px;
+  text-align: center;
+  font-weight: 600;
+  color: #444;
+}
+
+.donor-list {
+  list-style-type: none;
+  padding: 0;
+  text-align: center;
+  margin-top: 8px;
+}
+
+.donor-name {
+  font-size: 20px;
+  font-weight: 500;
+  color: #8b4513;
+  margin: 4px 0;
+  font-family: 'Quicksand', sans-serif;
+}
+
+.donor-list {
+  list-style-type: none;
+  padding: 0;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.donor-name {
+  font-size: 20px;
+  font-weight: 500;
+  color: #8b4513;
+  margin: 4px 0;
+  font-family: 'Quicksand', sans-serif;
+}
+
+.advanced {
+  max-width: 900px;
+  padding: 60px 20px;
+  margin: auto;
+  padding-bottom: 100px;
+}
+
+.advanced h2 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #2f3e46;
+  margin-bottom: 15px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 5px;
+  text-align: center;
+}
+
+.no-border {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.no-border th {
+  background-color: #f5f5f5;
+  font-weight: 600;
+}
+
+.no-border tr:hover {
+  background-color: #fdf3e7;
+  transition: background-color 0.3s;
+}
+
+.fetch-button {
+  background: linear-gradient(to right, #fbd1b7, #fcb78e);
+  color: #4B2E2E;
+  font-weight: 600;
+}
+
+.fetch-button:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(to right, #ffcaa4, #fcb78e);
+}
+
+.result-text {
+  font-size: 18px;
+  font-weight: 500;
+  color: #333;
+  text-align: center;
+  margin-top: 20px;
+  line-height: 1.5;
+}
+
+.section-divider {
+  width: 100%;
+  height: 1px;
+  background-color: #e0dcd5;
+  margin: 50px 0;
+}
+
+.button-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+
+
+
+
+

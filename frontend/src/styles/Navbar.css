@@ -1,0 +1,49 @@
+.Navbar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    z-index: 100;
+    background: #fcd5b8;
+    width: 100%;
+}
+
+.Navbar ul {
+    list-style: none;
+}
+
+.Navlinks {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 50px;
+    padding: 20px;
+    font-size: 18px;
+}
+
+.Navlink img {
+    height: 18px;
+    width: auto;
+}
+
+.Navlink {
+    display: flex;
+    flex-direction: row;
+    gap: 6px;
+    align-items: baseline;
+    cursor: pointer;
+}
+
+.Navlink:hover {
+    color: #fcd5b8;
+    background: #df8484;
+    border-radius: 5px;
+    transform: scale(1.1);
+}
+
+.Navlinks a {
+    text-decoration: none;
+    color: inherit;
+}
